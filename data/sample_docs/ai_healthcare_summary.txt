@@ -1,0 +1,20 @@
+AI in Healthcare: A Research Summary
+
+Introduction
+Artificial intelligence is increasingly being applied to healthcare challenges including disease diagnosis, treatment planning, and patient outcome prediction. This document summarizes key findings from recent research.
+
+Key Findings
+1. Machine learning models trained on electronic health records (EHR) can predict 30-day hospital readmission with AUC scores between 0.70 and 0.85.
+2. Deep learning approaches applied to medical imaging (chest X-rays, MRI) have achieved diagnostic accuracy comparable to specialist physicians for select conditions.
+3. Natural language processing (NLP) applied to clinical notes can extract structured information with F1 scores exceeding 0.80 for named entity recognition tasks.
+
+Methodology
+Studies reviewed used a combination of supervised learning (logistic regression, gradient boosting, neural networks) and unsupervised techniques (clustering, topic modeling). Data sources included MIMIC-III, UK Biobank, and institutional EHR systems.
+
+Limitations
+- Most studies were retrospective and single-institution.
+- Class imbalance (rare conditions) remains a persistent challenge.
+- Model interpretability is critical for clinical adoption and remains an open problem.
+
+Conclusions
+AI shows strong promise in healthcare applications. Key barriers to deployment include data privacy, regulatory approval, and the need for prospective validation studies. Explainability methods like SHAP and LIME are increasingly used to build clinician trust.
