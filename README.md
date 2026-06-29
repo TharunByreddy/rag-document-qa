@@ -142,4 +142,4 @@ rag-document-qa/
 **Tharun Byreddy** — Data Scientist @ AT&T | M.S. Statistical Data Science, SFSU
 
 - GitHub: [@TharunByreddy](https://github.com/TharunByreddy)
-- LinkedIn: [linkedin.com/in/tharun-reddy3](https://linkedin.com/in/tharun-reddy3)
+- LinkedIn: [linkedin.com/in/tharun-byreddy](https://linkedin.com/in/tharun-byreddy)
